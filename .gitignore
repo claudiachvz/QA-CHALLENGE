@@ -1,0 +1,20 @@
+# Maven / Karate
+target/
+*.class
+*.rar
+
+# IDEs
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+*.iml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Sistema
+.DS_Store
